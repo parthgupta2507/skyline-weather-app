@@ -4,6 +4,8 @@
 
 [![Live Demo]: https://parthgupta2507.github.io/skyline-weather-app/
 
+##Linkdin Profile: (https://www.linkedin.com/in/parth-gupta-049802388/)
+
 
 
 ---
