@@ -7,7 +7,7 @@
 ---
 
 ## Live Demo
-🔗 **Try the App Live:** [https://your-live-demo-link.vercel.app](https://your-live-demo-link.vercel.app)
+🔗 **Try the App Live:** [https://your-live-demo-link.vercel.app](https://parthgupta2507.github.io/skyline-weather-app/)
 
 *(Replace the link above with your actual deployed URL on GitHub Pages, Vercel, or Netlify)*
 
