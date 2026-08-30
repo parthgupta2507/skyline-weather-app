@@ -59,14 +59,12 @@ The user interface displays:
 
 ## How to Run this project?
 
-### Option 1: Live Web Link
-Visit the deployed application instantly at [https://your-live-demo-link.vercel.app](https://your-live-demo-link.vercel.app).
 
-### Option 2: Direct Execution
+### Option 1: Direct Execution
 1. Clone or download this repository.
 2. Open `index.html` directly in any modern web browser (Chrome, Firefox, Edge, Safari)[cite: 1].
 
-### Option 3: Local Web Server
+### Option 2: Local Web Server
 1. Clone the repository:
    ```bash
    git clone [https://github.com/your-username/skyline-weather.git](https://github.com/your-username/skyline-weather.git)
